@@ -1,0 +1,22 @@
+/* Contenedor general de la app */
+.app-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f4f6f9, #e5e7eb);
+  padding: 40px 20px;
+}
+
+/* Contenido interno */
+.app-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  gap: 40px;
+}
+
+/* En pantallas grandes, poner en dos columnas */
+@media (min-width: 992px) {
+  .app-content {
+    grid-template-columns: 1fr 2fr;
+    align-items: start;
+  }
+}

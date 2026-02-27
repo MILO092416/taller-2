@@ -1,0 +1,43 @@
+<div class="form-container">
+
+  <div class="form-card">
+
+    <h2>Registrar Curso</h2>
+
+    <div class="form-group">
+      <input 
+        type="text" 
+        [(ngModel)]="nombre" 
+        placeholder="Nombre del curso">
+    </div>
+
+    <div class="form-group">
+      <input 
+        type="number" 
+        [(ngModel)]="duracion" 
+        placeholder="Duración en horas"
+        main="1">
+    </div>
+
+    <div class="form-group">
+      <select [(ngModel)]="nivel">
+        <option value="Basico">Básico</option>
+        <option value="Intermedio">Intermedio</option>
+        <option value="Avanzado">Avanzado</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <select [(ngModel)]="activo">
+        <option [ngValue]="true">Activo</option>
+        <option [ngValue]="false">Inactivo</option>
+      </select>
+    </div>
+
+    <button class="btn-primary" (click)="registrarCurso()">
+      Registrar
+    </button>
+
+  </div>
+
+</div>
